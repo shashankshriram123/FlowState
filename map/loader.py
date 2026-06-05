@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-from map.schema import Intersection, RoadSegment, SimMap, SpawnPoint, TrafficLight
+from map.schema import Intersection, ParkingLot, PointOfInterest, RoadSegment, SimMap, SpawnPoint, TrafficLight
 
 
 class MapValidationError(ValueError):
@@ -81,10 +81,46 @@ def parse_map(data: dict[str, Any]) -> SimMap:
         if spawn.road_id not in road_ids:
             raise MapValidationError(f"Spawn {spawn.id} references unknown road {spawn.road_id}")
 
-    return SimMap(data["meta"], roads, intersections, lights, spawns)
+    pois = [
+        PointOfInterest(
+            id=str(item["id"]),
+            name=str(item["name"]),
+            type=str(item["type"]),
+            position=_point(item["position"]),
+            road_id=str(item["road_id"]),
+            parking_lot=_parking_lot(item.get("parking_lot")),
+        )
+        for item in data.get("pois", [])
+    ]
+    poi_ids = {poi.id for poi in pois}
+    if len(poi_ids) != len(pois):
+        raise MapValidationError("POI ids must be unique")
+    for poi in pois:
+        if poi.road_id not in road_ids:
+            raise MapValidationError(f"POI {poi.id} references unknown road {poi.road_id}")
+
+    return SimMap(data["meta"], roads, intersections, lights, spawns, pois)
 
 
 def _point(value: Any) -> tuple[float, float]:
     if not isinstance(value, list | tuple) or len(value) != 2:
         raise MapValidationError(f"Expected two-number point, got {value!r}")
     return (float(value[0]), float(value[1]))
+
+
+def _parking_lot(value: Any) -> ParkingLot | None:
+    if value is None:
+        return None
+    if not isinstance(value, dict):
+        raise MapValidationError(f"Expected parking_lot object, got {value!r}")
+    for key in ("position", "entrance", "stalls"):
+        if key not in value:
+            raise MapValidationError(f"Parking lot is missing required key: {key}")
+    stalls = [_point(stall) for stall in value["stalls"]]
+    if not stalls:
+        raise MapValidationError("Parking lot must have at least one stall")
+    return ParkingLot(
+        position=_point(value["position"]),
+        entrance=_point(value["entrance"]),
+        stalls=stalls,
+    )

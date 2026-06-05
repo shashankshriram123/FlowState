@@ -1,643 +1,108 @@
 {
-  "meta": {
-    "name": "generated-42",
-    "grid_size": 5,
-    "seed": 42
-  },
+  "meta": {"name": "default-city", "grid_size": 5, "seed": 42},
   "roads": [
-    {
-      "id": "r1",
-      "start": [
-        140,
-        140
-      ],
-      "end": [
-        140,
-        260
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r2",
-      "start": [
-        140,
-        260
-      ],
-      "end": [
-        140,
-        380
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r3",
-      "start": [
-        140,
-        380
-      ],
-      "end": [
-        260,
-        380
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r4",
-      "start": [
-        140,
-        380
-      ],
-      "end": [
-        140,
-        500
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r5",
-      "start": [
-        140,
-        500
-      ],
-      "end": [
-        260,
-        500
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r6",
-      "start": [
-        260,
-        380
-      ],
-      "end": [
-        380,
-        380
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r7",
-      "start": [
-        260,
-        380
-      ],
-      "end": [
-        260,
-        500
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r8",
-      "start": [
-        260,
-        500
-      ],
-      "end": [
-        380,
-        500
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r9",
-      "start": [
-        260,
-        500
-      ],
-      "end": [
-        260,
-        620
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r10",
-      "start": [
-        260,
-        620
-      ],
-      "end": [
-        380,
-        620
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r11",
-      "start": [
-        380,
-        140
-      ],
-      "end": [
-        500,
-        140
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r12",
-      "start": [
-        380,
-        140
-      ],
-      "end": [
-        380,
-        260
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r13",
-      "start": [
-        380,
-        260
-      ],
-      "end": [
-        500,
-        260
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r14",
-      "start": [
-        380,
-        260
-      ],
-      "end": [
-        380,
-        380
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r15",
-      "start": [
-        380,
-        380
-      ],
-      "end": [
-        500,
-        380
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r16",
-      "start": [
-        380,
-        380
-      ],
-      "end": [
-        380,
-        500
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r17",
-      "start": [
-        380,
-        500
-      ],
-      "end": [
-        380,
-        620
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r18",
-      "start": [
-        380,
-        620
-      ],
-      "end": [
-        500,
-        620
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r19",
-      "start": [
-        500,
-        140
-      ],
-      "end": [
-        500,
-        260
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r20",
-      "start": [
-        500,
-        260
-      ],
-      "end": [
-        500,
-        380
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r21",
-      "start": [
-        500,
-        380
-      ],
-      "end": [
-        620,
-        380
-      ],
-      "direction": "horizontal",
-      "lanes": 2,
-      "speed_limit": 40
-    },
-    {
-      "id": "r22",
-      "start": [
-        620,
-        380
-      ],
-      "end": [
-        620,
-        500
-      ],
-      "direction": "vertical",
-      "lanes": 2,
-      "speed_limit": 40
-    }
+    {"id": "r1", "start": [120, 100], "end": [120, 230], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r2", "start": [120, 230], "end": [120, 360], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r3", "start": [120, 360], "end": [120, 490], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r4", "start": [120, 490], "end": [120, 620], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r5", "start": [320, 100], "end": [320, 230], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r6", "start": [320, 230], "end": [320, 360], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r7", "start": [320, 360], "end": [320, 490], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r8", "start": [320, 490], "end": [320, 620], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r9", "start": [520, 100], "end": [520, 230], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r10", "start": [520, 230], "end": [520, 360], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r11", "start": [520, 360], "end": [520, 490], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r12", "start": [520, 490], "end": [520, 620], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r13", "start": [720, 100], "end": [720, 230], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r14", "start": [720, 230], "end": [720, 360], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r15", "start": [720, 360], "end": [720, 490], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r16", "start": [720, 490], "end": [720, 620], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r17", "start": [920, 100], "end": [920, 230], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r18", "start": [920, 230], "end": [920, 360], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r19", "start": [920, 360], "end": [920, 490], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r20", "start": [920, 490], "end": [920, 620], "direction": "vertical", "lanes": 2, "speed_limit": 40},
+    {"id": "r21", "start": [120, 100], "end": [320, 100], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r22", "start": [320, 100], "end": [520, 100], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r23", "start": [520, 100], "end": [720, 100], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r24", "start": [720, 100], "end": [920, 100], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r25", "start": [120, 230], "end": [320, 230], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r26", "start": [320, 230], "end": [520, 230], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r27", "start": [520, 230], "end": [720, 230], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r28", "start": [720, 230], "end": [920, 230], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r29", "start": [120, 360], "end": [320, 360], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r30", "start": [320, 360], "end": [520, 360], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r31", "start": [520, 360], "end": [720, 360], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r32", "start": [720, 360], "end": [920, 360], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r33", "start": [120, 490], "end": [320, 490], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r34", "start": [320, 490], "end": [520, 490], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r35", "start": [520, 490], "end": [720, 490], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r36", "start": [720, 490], "end": [920, 490], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r37", "start": [120, 620], "end": [320, 620], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r38", "start": [320, 620], "end": [520, 620], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r39", "start": [520, 620], "end": [720, 620], "direction": "horizontal", "lanes": 2, "speed_limit": 40},
+    {"id": "r40", "start": [720, 620], "end": [920, 620], "direction": "horizontal", "lanes": 2, "speed_limit": 40}
   ],
   "intersections": [
-    {
-      "id": "i2",
-      "position": [
-        140,
-        260
-      ],
-      "connected_roads": [
-        "r1",
-        "r2"
-      ]
-    },
-    {
-      "id": "i3",
-      "position": [
-        140,
-        380
-      ],
-      "connected_roads": [
-        "r2",
-        "r3",
-        "r4"
-      ]
-    },
-    {
-      "id": "i4",
-      "position": [
-        140,
-        500
-      ],
-      "connected_roads": [
-        "r4",
-        "r5"
-      ]
-    },
-    {
-      "id": "i5",
-      "position": [
-        260,
-        380
-      ],
-      "connected_roads": [
-        "r3",
-        "r6",
-        "r7"
-      ]
-    },
-    {
-      "id": "i6",
-      "position": [
-        260,
-        500
-      ],
-      "connected_roads": [
-        "r5",
-        "r7",
-        "r8",
-        "r9"
-      ]
-    },
-    {
-      "id": "i7",
-      "position": [
-        260,
-        620
-      ],
-      "connected_roads": [
-        "r9",
-        "r10"
-      ]
-    },
-    {
-      "id": "i8",
-      "position": [
-        380,
-        140
-      ],
-      "connected_roads": [
-        "r11",
-        "r12"
-      ]
-    },
-    {
-      "id": "i9",
-      "position": [
-        380,
-        260
-      ],
-      "connected_roads": [
-        "r12",
-        "r13",
-        "r14"
-      ]
-    },
-    {
-      "id": "i10",
-      "position": [
-        380,
-        380
-      ],
-      "connected_roads": [
-        "r6",
-        "r14",
-        "r15",
-        "r16"
-      ]
-    },
-    {
-      "id": "i11",
-      "position": [
-        380,
-        500
-      ],
-      "connected_roads": [
-        "r8",
-        "r16",
-        "r17"
-      ]
-    },
-    {
-      "id": "i12",
-      "position": [
-        380,
-        620
-      ],
-      "connected_roads": [
-        "r10",
-        "r17",
-        "r18"
-      ]
-    },
-    {
-      "id": "i13",
-      "position": [
-        500,
-        140
-      ],
-      "connected_roads": [
-        "r11",
-        "r19"
-      ]
-    },
-    {
-      "id": "i14",
-      "position": [
-        500,
-        260
-      ],
-      "connected_roads": [
-        "r13",
-        "r19",
-        "r20"
-      ]
-    },
-    {
-      "id": "i15",
-      "position": [
-        500,
-        380
-      ],
-      "connected_roads": [
-        "r15",
-        "r20",
-        "r21"
-      ]
-    },
-    {
-      "id": "i17",
-      "position": [
-        620,
-        380
-      ],
-      "connected_roads": [
-        "r21",
-        "r22"
-      ]
-    }
+    {"id": "i1", "position": [120, 100], "connected_roads": ["r1", "r21"]},
+    {"id": "i2", "position": [320, 100], "connected_roads": ["r5", "r21", "r22"]},
+    {"id": "i3", "position": [520, 100], "connected_roads": ["r9", "r22", "r23"]},
+    {"id": "i4", "position": [720, 100], "connected_roads": ["r13", "r23", "r24"]},
+    {"id": "i5", "position": [920, 100], "connected_roads": ["r17", "r24"]},
+    {"id": "i6", "position": [120, 230], "connected_roads": ["r1", "r2", "r25"]},
+    {"id": "i7", "position": [320, 230], "connected_roads": ["r5", "r6", "r25", "r26"]},
+    {"id": "i8", "position": [520, 230], "connected_roads": ["r9", "r10", "r26", "r27"]},
+    {"id": "i9", "position": [720, 230], "connected_roads": ["r13", "r14", "r27", "r28"]},
+    {"id": "i10", "position": [920, 230], "connected_roads": ["r17", "r18", "r28"]},
+    {"id": "i11", "position": [120, 360], "connected_roads": ["r2", "r3", "r29"]},
+    {"id": "i12", "position": [320, 360], "connected_roads": ["r6", "r7", "r29", "r30"]},
+    {"id": "i13", "position": [520, 360], "connected_roads": ["r10", "r11", "r30", "r31"]},
+    {"id": "i14", "position": [720, 360], "connected_roads": ["r14", "r15", "r31", "r32"]},
+    {"id": "i15", "position": [920, 360], "connected_roads": ["r18", "r19", "r32"]},
+    {"id": "i16", "position": [120, 490], "connected_roads": ["r3", "r4", "r33"]},
+    {"id": "i17", "position": [320, 490], "connected_roads": ["r7", "r8", "r33", "r34"]},
+    {"id": "i18", "position": [520, 490], "connected_roads": ["r11", "r12", "r34", "r35"]},
+    {"id": "i19", "position": [720, 490], "connected_roads": ["r15", "r16", "r35", "r36"]},
+    {"id": "i20", "position": [920, 490], "connected_roads": ["r19", "r20", "r36"]},
+    {"id": "i21", "position": [120, 620], "connected_roads": ["r4", "r37"]},
+    {"id": "i22", "position": [320, 620], "connected_roads": ["r8", "r37", "r38"]},
+    {"id": "i23", "position": [520, 620], "connected_roads": ["r12", "r38", "r39"]},
+    {"id": "i24", "position": [720, 620], "connected_roads": ["r16", "r39", "r40"]},
+    {"id": "i25", "position": [920, 620], "connected_roads": ["r20", "r40"]}
   ],
   "traffic_lights": [
-    {
-      "id": "tl2",
-      "intersection_id": "i3",
-      "cycle_duration": 30,
-      "offset": 2
-    },
-    {
-      "id": "tl4",
-      "intersection_id": "i5",
-      "cycle_duration": 30,
-      "offset": 0
-    },
-    {
-      "id": "tl5",
-      "intersection_id": "i6",
-      "cycle_duration": 30,
-      "offset": 1
-    },
-    {
-      "id": "tl8",
-      "intersection_id": "i9",
-      "cycle_duration": 30,
-      "offset": 0
-    },
-    {
-      "id": "tl9",
-      "intersection_id": "i10",
-      "cycle_duration": 30,
-      "offset": 1
-    },
-    {
-      "id": "tl10",
-      "intersection_id": "i11",
-      "cycle_duration": 30,
-      "offset": 2
-    },
-    {
-      "id": "tl11",
-      "intersection_id": "i12",
-      "cycle_duration": 30,
-      "offset": 3
-    },
-    {
-      "id": "tl13",
-      "intersection_id": "i14",
-      "cycle_duration": 30,
-      "offset": 1
-    },
-    {
-      "id": "tl14",
-      "intersection_id": "i15",
-      "cycle_duration": 30,
-      "offset": 2
-    }
+    {"id": "tl7", "intersection_id": "i7", "cycle_duration": 30, "offset": 1},
+    {"id": "tl8", "intersection_id": "i8", "cycle_duration": 30, "offset": 2},
+    {"id": "tl9", "intersection_id": "i9", "cycle_duration": 30, "offset": 3},
+    {"id": "tl12", "intersection_id": "i12", "cycle_duration": 30, "offset": 0},
+    {"id": "tl13", "intersection_id": "i13", "cycle_duration": 30, "offset": 1},
+    {"id": "tl14", "intersection_id": "i14", "cycle_duration": 30, "offset": 2},
+    {"id": "tl17", "intersection_id": "i17", "cycle_duration": 30, "offset": 3},
+    {"id": "tl18", "intersection_id": "i18", "cycle_duration": 30, "offset": 0},
+    {"id": "tl19", "intersection_id": "i19", "cycle_duration": 30, "offset": 1}
   ],
   "spawn_points": [
-    {
-      "id": "sp1",
-      "position": [
-        140,
-        140
-      ],
-      "heading": 0.0,
-      "road_id": "r1"
-    },
-    {
-      "id": "sp2",
-      "position": [
-        140,
-        260
-      ],
-      "heading": 0.0,
-      "road_id": "r1"
-    },
-    {
-      "id": "sp3",
-      "position": [
-        140,
-        380
-      ],
-      "heading": 0.0,
-      "road_id": "r2"
-    },
-    {
-      "id": "sp4",
-      "position": [
-        140,
-        500
-      ],
-      "heading": 0.0,
-      "road_id": "r4"
-    },
-    {
-      "id": "sp5",
-      "position": [
-        260,
-        380
-      ],
-      "heading": 0.0,
-      "road_id": "r3"
-    },
-    {
-      "id": "sp6",
-      "position": [
-        260,
-        500
-      ],
-      "heading": 0.0,
-      "road_id": "r5"
-    },
-    {
-      "id": "sp7",
-      "position": [
-        260,
-        620
-      ],
-      "heading": 0.0,
-      "road_id": "r9"
-    },
-    {
-      "id": "sp8",
-      "position": [
-        380,
-        140
-      ],
-      "heading": 0.0,
-      "road_id": "r11"
-    },
-    {
-      "id": "sp9",
-      "position": [
-        380,
-        260
-      ],
-      "heading": 0.0,
-      "road_id": "r12"
-    },
-    {
-      "id": "sp10",
-      "position": [
-        380,
-        380
-      ],
-      "heading": 0.0,
-      "road_id": "r6"
-    }
+    {"id": "sp1", "position": [120, 100], "heading": 0.0, "road_id": "r1"},
+    {"id": "sp2", "position": [320, 100], "heading": 0.0, "road_id": "r5"},
+    {"id": "sp3", "position": [520, 100], "heading": 0.0, "road_id": "r9"},
+    {"id": "sp4", "position": [720, 100], "heading": 0.0, "road_id": "r13"},
+    {"id": "sp5", "position": [920, 100], "heading": 0.0, "road_id": "r17"},
+    {"id": "sp6", "position": [120, 620], "heading": 0.0, "road_id": "r4"},
+    {"id": "sp7", "position": [320, 620], "heading": 0.0, "road_id": "r8"},
+    {"id": "sp8", "position": [520, 620], "heading": 0.0, "road_id": "r12"},
+    {"id": "sp9", "position": [720, 620], "heading": 0.0, "road_id": "r16"},
+    {"id": "sp10", "position": [920, 620], "heading": 0.0, "road_id": "r20"},
+    {"id": "sp11", "position": [120, 360], "heading": 0.0, "road_id": "r29"},
+    {"id": "sp12", "position": [920, 360], "heading": 0.0, "road_id": "r32"}
+  ],
+  "pois": [
+    {"id": "home_north", "name": "North Homes", "type": "residential", "position": [70, 165], "road_id": "r1", "parking_lot": {"position": [88, 165], "entrance": [108, 165], "stalls": [[88, 145], [88, 165], [88, 185]]}},
+    {"id": "office_civic", "name": "Civic Office", "type": "office", "position": [420, 180], "road_id": "r26", "parking_lot": {"position": [420, 205], "entrance": [420, 222], "stalls": [[400, 205], [420, 205], [440, 205]]}},
+    {"id": "school", "name": "School", "type": "school", "position": [320, 54], "road_id": "r21", "parking_lot": {"position": [320, 76], "entrance": [320, 92], "stalls": [[300, 76], [320, 76], [340, 76]]}},
+    {"id": "hospital", "name": "Hospital", "type": "hospital", "position": [770, 295], "road_id": "r14", "parking_lot": {"position": [742, 295], "entrance": [728, 295], "stalls": [[742, 275], [742, 295], [742, 315]]}},
+    {"id": "market", "name": "Market", "type": "market", "position": [420, 538], "road_id": "r34", "parking_lot": {"position": [420, 512], "entrance": [420, 498], "stalls": [[400, 512], [420, 512], [440, 512]]}},
+    {"id": "central_park", "name": "Central Park", "type": "park", "position": [770, 555], "road_id": "r16", "parking_lot": {"position": [742, 555], "entrance": [728, 555], "stalls": [[742, 535], [742, 555], [742, 575]]}},
+    {"id": "station", "name": "Station", "type": "station", "position": [820, 314], "road_id": "r32", "parking_lot": {"position": [820, 338], "entrance": [820, 352], "stalls": [[800, 338], [820, 338], [840, 338]]}},
+    {"id": "campus", "name": "Campus", "type": "campus", "position": [270, 425], "road_id": "r7", "parking_lot": {"position": [292, 425], "entrance": [312, 425], "stalls": [[292, 405], [292, 425], [292, 445]]}},
+    {"id": "home_south", "name": "South Homes", "type": "residential", "position": [970, 555], "road_id": "r20", "parking_lot": {"position": [942, 555], "entrance": [928, 555], "stalls": [[942, 535], [942, 555], [942, 575]]}}
   ]
 }

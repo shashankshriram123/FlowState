@@ -50,12 +50,47 @@ def generate_map(seed: int = 42, grid_size: int = 5, density: float = 0.65) -> d
     for idx, (pos, road_ids) in enumerate(sorted(endpoints.items())[: max(4, min(10, len(endpoints)))], start=1):
         spawn_points.append({"id": f"sp{idx}", "position": list(pos), "heading": 0.0, "road_id": road_ids[0]})
 
+    poi_types = [
+        ("Home", "residential"),
+        ("Office", "commercial"),
+        ("Campus", "university"),
+        ("Hospital", "hospital"),
+        ("Market", "retail"),
+        ("Park", "park"),
+        ("Station", "transit"),
+    ]
+    pois = []
+    for idx, road in enumerate(roads[: len(poi_types)], start=1):
+        name, poi_type = poi_types[idx - 1]
+        mid_x = int((road["start"][0] + road["end"][0]) / 2)
+        mid_y = int((road["start"][1] + road["end"][1]) / 2)
+        side = -1 if idx % 2 else 1
+        if road["direction"] == "horizontal":
+            position = [mid_x, mid_y + side * cell // 3]
+            entrance = [mid_x, mid_y + side * cell // 6]
+            parking = [mid_x, mid_y + side * cell // 4]
+            stalls = [[mid_x - cell // 6, parking[1]], [mid_x, parking[1]], [mid_x + cell // 6, parking[1]]]
+        else:
+            position = [mid_x + side * cell // 3, mid_y]
+            entrance = [mid_x + side * cell // 6, mid_y]
+            parking = [mid_x + side * cell // 4, mid_y]
+            stalls = [[parking[0], mid_y - cell // 6], [parking[0], mid_y], [parking[0], mid_y + cell // 6]]
+        pois.append({
+            "id": f"poi{idx}",
+            "name": name,
+            "type": poi_type,
+            "position": position,
+            "road_id": road["id"],
+            "parking_lot": {"position": parking, "entrance": entrance, "stalls": stalls},
+        })
+
     return {
         "meta": {"name": f"generated-{seed}", "grid_size": grid_size, "seed": seed},
         "roads": roads,
         "intersections": intersections,
         "traffic_lights": lights,
         "spawn_points": spawn_points,
+        "pois": pois,
     }
 
 
